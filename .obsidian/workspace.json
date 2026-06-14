@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "711bacfa28456705",
+    "type": "split",
+    "children": [
+      {
+        "id": "9dfaa8e1bb34a887",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "530cf6a624d3caf7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projects/List of Repeating Tasks/main.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "main"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "543bc6d31939f4f4",
+    "type": "split",
+    "children": [
+      {
+        "id": "a030edb0ebcdc53e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da6ca70821c04cd7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c803a778bcea804a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "02dc4602649254cb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2f264ebc0f025073",
+    "type": "split",
+    "children": [
+      {
+        "id": "bd499fefc86d0e41",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eb832240cec346ea",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Agent Access Guide.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Agent Access Guide"
+            }
+          },
+          {
+            "id": "91aa0c9d3cd31272",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Agent Access Guide.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Agent Access Guide"
+            }
+          },
+          {
+            "id": "0a4b7a441b957735",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2d15a1e77b5a2805",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b923a49d0529101c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Agent Access Guide.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Agent Access Guide"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "github-sync-multi-platform:Obsidian-Github-Sync-Multi-Platform: Sync all notes": false
+    }
+  },
+  "active": "530cf6a624d3caf7",
+  "lastOpenFiles": [
+    "Projects/_index.md",
+    "Obsidian Cheatsheet.md",
+    "Credentials.md",
+    "Projects/List of Repeating Tasks/main.md",
+    "Projects/TEMPLATE/desktop.ini",
+    "Projects/Obsidian Project Tracker/desktop.ini",
+    "Projects/List of Repeating Tasks/desktop.ini",
+    "Templates/desktop.ini",
+    "Projects/desktop.ini",
+    "Journal/desktop.ini",
+    "Agent Access Guide.md",
+    "Projects/List of Repeating Tasks/tasks.md",
+    "Projects/List of Repeating Tasks/log.md",
+    "Projects/List of Repeating Tasks",
+    "Templates/daily.md",
+    "Journal/_index.md",
+    "Journal/2026-06-10 Wednesday.md",
+    "Journal/2026/06/10.md",
+    "Journal/2026/06",
+    "Journal/2026",
+    "Journal",
+    "Projects/Obsidian Project Tracker/main.md",
+    "Projects/Obsidian Project Tracker/tasks.md",
+    "Projects/Obsidian Project Tracker/log.md",
+    "Projects/README.md",
+    "Welcome.md",
+    "Projects/TEMPLATE/log.md",
+    "Projects/TEMPLATE/tasks.md",
+    "Projects/TEMPLATE/main.md",
+    "2026-06-10.md"
+  ]
+}
